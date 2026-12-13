@@ -18,3 +18,11 @@ Least correlated indicator: women's labour force participation (lfp_female).
 Base year: 1950 (or yours)
 Average annual growth rate, 1950-2022: 2.21%
 (i) Panel (b), the log axis, gives the truer picture. On a linear axis, recent growth looks huge only because the levels are bigger, while the same percentage growth in the 1950s looks tiny. On a log axis, equal vertical distances mean equal percentage changes, so the slope shows the real growth rate. (ii) I chose 1950 as my base year because it is the first year of the data, so the index shows total growth since then. A later base year, like 2000, would put earlier years below 100 and change where the line looks high or low, but not its shape. (iii) The centred moving average needs two years on each side, so it stops in 2020 and is missing for 2021 and 2022. The HP trend continues to 2022, but it is less reliable at the end of the sample and smooths over the 2020 dip.
+
+
+## Question 4
+
+Doubling year of the Philippines: 1976
+Std. dev. of log GDP per capita across my six countries: 0.79 (1950), 1.11 (2022)
+(sample standard deviation, n-1)
+(i) My six countries diverged. The standard deviation of log GDP per capita across them rose from 0.79 in 1950 to 1.11 in 2022. The world as a whole also diverged, from 0.94 to 1.27, by a similar amount, so my group moved much like the world. (ii) Figure 4a is in calendar time, so it hides how quickly each country grew once it reached the same milestone. Figure 4b aligns all six at the year their income doubled, which lets me compare speed after doubling directly, instead of comparing different calendar years. (iii) Six countries is a very small, hand-picked group. One outlier such as Norway can drive the whole result, so I cannot conclude anything about convergence in general from them.
