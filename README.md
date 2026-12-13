@@ -11,3 +11,10 @@ Changing the indicators mattered more than changing the formula. When I switched
 
 Least correlated indicator: women's labour force participation (lfp_female).
 (i) Women's labour force participation is the least correlated indicator. Its correlation with the other seven is close to zero, while those seven mostly move together. So an index that includes it mixes two different ideas, development and women's work, and it can change a country's rank even when its income and health stay the same. (ii) Angola breaks the pattern. Its income score is almost the same as the Philippines (0.68 against 0.70), but its university enrolment score is only 0.10 against 0.47, even though income and enrolment usually rise together. (iii) I chose small multiples because each country gets its own panel, so its profile is easy to read. But it is hard to compare one indicator across all six countries at once.
+
+
+## Question 3
+
+Base year: 1950 (or yours)
+Average annual growth rate, 1950-2022: 2.21%
+(i) Panel (b), the log axis, gives the truer picture. On a linear axis, recent growth looks huge only because the levels are bigger, while the same percentage growth in the 1950s looks tiny. On a log axis, equal vertical distances mean equal percentage changes, so the slope shows the real growth rate. (ii) I chose 1950 as my base year because it is the first year of the data, so the index shows total growth since then. A later base year, like 2000, would put earlier years below 100 and change where the line looks high or low, but not its shape. (iii) The centred moving average needs two years on each side, so it stops in 2020 and is missing for 2021 and 2022. The HP trend continues to 2022, but it is less reliable at the end of the sample and smooths over the 2020 dip.
